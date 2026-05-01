@@ -1,4 +1,4 @@
-% RC circuit application
+% RC circuit application solving using ode 45 try too use another solver, i suggest using ode 15
 % Define some constants
 RC = 0.2;
 vi = 2;
